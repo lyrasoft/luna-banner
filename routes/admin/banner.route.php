@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace App\Routes;
 
 use Lyrasoft\Banner\Module\Admin\Banner\BannerController;

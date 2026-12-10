@@ -15,8 +15,6 @@ use MyCLabs\Enum\Enum;
 use Windwalker\Utilities\Contract\LanguageInterface;
 use Windwalker\Utilities\Enum\EnumRichInterface;
 use Windwalker\Utilities\Enum\EnumRichTrait;
-use Windwalker\Utilities\Enum\EnumTranslatableInterface;
-use Windwalker\Utilities\Enum\EnumTranslatableTrait;
 
 /**
  * The BannerVideoType enum class.

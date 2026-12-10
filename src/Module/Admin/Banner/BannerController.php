@@ -19,7 +19,6 @@ use Lyrasoft\Luna\Entity\Category;
 use Unicorn\Aws\S3Service;
 use Unicorn\Controller\CrudController;
 use Unicorn\Controller\GridController;
-use Unicorn\Upload\FileUploadManager;
 use Unicorn\Upload\FileUploadOptions;
 use Unicorn\Upload\FileUploadService;
 use Unicorn\Upload\ResizeConfig;
@@ -39,7 +38,8 @@ class BannerController
         AppContext $app,
         CrudController $controller,
         Navigator $nav,
-        #[Autowire] BannerRepository $repository,
+        #[Autowire]
+        BannerRepository $repository,
         BannerService $bannerService,
     ): mixed {
         $form = $app->make(EditForm::class);
@@ -139,7 +139,8 @@ class BannerController
 
     public function delete(
         AppContext $app,
-        #[Autowire] BannerRepository $repository,
+        #[Autowire]
+        BannerRepository $repository,
         CrudController $controller
     ): mixed {
         return $app->call([$controller, 'delete'], compact('repository'));
@@ -147,7 +148,8 @@ class BannerController
 
     public function filter(
         AppContext $app,
-        #[Autowire] BannerRepository $repository,
+        #[Autowire]
+        BannerRepository $repository,
         GridController $controller
     ): mixed {
         return $app->call([$controller, 'filter'], compact('repository'));
@@ -155,7 +157,8 @@ class BannerController
 
     public function batch(
         AppContext $app,
-        #[Autowire] BannerRepository $repository,
+        #[Autowire]
+        BannerRepository $repository,
         GridController $controller
     ): mixed {
         $task = $app->input('task');
@@ -170,7 +173,8 @@ class BannerController
 
     public function copy(
         AppContext $app,
-        #[Autowire] BannerRepository $repository,
+        #[Autowire]
+        BannerRepository $repository,
         GridController $controller
     ): mixed {
         return $app->call([$controller, 'copy'], compact('repository'));

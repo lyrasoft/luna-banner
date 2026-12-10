@@ -29,8 +29,7 @@ class GridForm implements FieldDefinitionInterface
 
     public function __construct(
         protected BannerService $bannerService
-    ) {
-    }
+    ) {}
 
     /**
      * Define the form fields.

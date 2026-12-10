@@ -24,7 +24,7 @@ use Windwalker\Utilities\Enum\EnumTranslatableInterface;
 
 use function Windwalker\value;
 
-return new /** Banner Seeder */ class extends AbstractSeeder {
+return new /** Banner Seeder */ class () extends AbstractSeeder {
     #[SeedImport]
     public function import(BannerService $bannerService): void
     {

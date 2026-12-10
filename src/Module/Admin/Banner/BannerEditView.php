@@ -42,9 +42,9 @@ class BannerEditView implements ViewModelInterface
         protected FormFactory $formFactory,
         protected Navigator $nav,
         protected BannerService $bannerService,
-        #[Autowire] protected BannerRepository $repository
-    ) {
-    }
+        #[Autowire]
+        protected BannerRepository $repository
+    ) {}
 
     /**
      * Prepare

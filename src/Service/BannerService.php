@@ -25,8 +25,7 @@ class BannerService
     public function __construct(
         protected Config $config,
         protected SystemUri $uri
-    ) {
-    }
+    ) {}
 
     /**
      * @return  class-string<EnumTranslatableInterface>|null

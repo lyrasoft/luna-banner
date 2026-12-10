@@ -40,5 +40,13 @@
                 ]
             }
         }
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.95"
+    },
+    "scripts": {
+        "cs-check": "@php vendor/bin/php-cs-fixer check --diff",
+        "cs-fix": "@php vendor/bin/php-cs-fixer fix",
+        "prepare-hooks": "git config core.hooksPath .githooks"
     }
 }

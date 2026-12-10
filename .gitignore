@@ -27,3 +27,4 @@ phpunit.xml
 
 # Extra #
 !.gitkeep
+.php-cs-fixer.cache

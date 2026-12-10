@@ -28,7 +28,6 @@ use Windwalker\Form\Field\HiddenField;
 use Windwalker\Form\Field\ListField;
 use Windwalker\Form\Field\TextareaField;
 use Windwalker\Form\Field\TextField;
-use Windwalker\Form\Field\UrlField;
 use Windwalker\Form\FieldDefinitionInterface;
 use Windwalker\Form\Form;
 
@@ -44,13 +43,12 @@ class EditForm implements FieldDefinitionInterface
         protected Config $config,
         protected BannerService $bannerService,
         protected ?string $type = null
-    ) {
-    }
+    ) {}
 
     /**
      * Define the form fields.
      *
-     * @param Form $form The Windwalker form object.
+     * @param  Form  $form  The Windwalker form object.
      *
      * @return  void
      */

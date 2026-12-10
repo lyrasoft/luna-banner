@@ -48,8 +48,7 @@ class BannerListView implements ViewModelInterface
         protected BannerRepository $repository,
         protected FormFactory $formFactory,
         protected BannerService $bannerService,
-    ) {
-    }
+    ) {}
 
     /**
      * Prepare view data.

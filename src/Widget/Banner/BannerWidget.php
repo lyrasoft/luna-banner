@@ -33,6 +33,7 @@ use Windwalker\Form\Field\TextareaField;
 use Windwalker\Form\Field\TextField;
 use Windwalker\Form\Field\UrlField;
 use Windwalker\Form\Form;
+
 use function Windwalker\collect;
 use function Windwalker\uid;
 
@@ -43,9 +44,7 @@ class BannerWidget extends AbstractWidget implements ViewModelInterface
 {
     use TranslatorTrait;
 
-    public function __construct(protected Config $config, protected BannerService $bannerService)
-    {
-    }
+    public function __construct(protected Config $config, protected BannerService $bannerService) {}
 
     public static function getTypeIcon(): string
     {

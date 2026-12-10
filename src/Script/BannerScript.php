@@ -23,7 +23,7 @@ class BannerScript extends AbstractScript
         if ($this->available()) {
             $this->js('vendor/youtube-background/jquery.youtube-background.min.js');
             $this->internalJS("new VideoBackgrounds('[data-vbg]')");
-            $this->internalCSS("[data-vbg] iframe { transition: opacity .3s ease-in-out; }");
+            $this->internalCSS('[data-vbg] iframe { transition: opacity .3s ease-in-out; }');
         }
     }
 
